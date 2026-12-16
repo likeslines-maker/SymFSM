@@ -691,3 +691,8 @@ Each new `bad`/target set is a fresh `ReverseReachable` (`O(V+E)`). For frequent
 
 SymFSM powers [SymSentinel](https://principium.pro/ru/symsentinel/) — a local antivirus and attack analyzer for Windows — where the library delivers high analysis speed through precomputed reachability indexes.
 
+---
+
+## Also used in SymFSM — Computable Thinking
+
+SymFSM also powers [SymFSM](https://principium.pro/ru/symfsm-2/), a Windows application that adds structured reasoning to LLMs. Instead of generating an answer immediately, it builds a cognitive map of the task, runs multiple thinking strategies, checks logical connectivity and goal reachability using SymFSM's automata and reachability indexes, repairs broken reasoning paths, and only then lets the LLM produce the final answer — improving GPQA Main accuracy from 62.95% to 77.90% in the published benchmark.
