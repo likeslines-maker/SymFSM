@@ -83,9 +83,7 @@ SymFSM handles two fundamentally different kinds of systems:
 
 The library is a .NET 8 project (`net8.0`, nullable + implicit usings enabled). Reference it from your project:
 
-```bash
-dotnet add package SymFSM
-```
+
 
 ```xml
 <ItemGroup>
